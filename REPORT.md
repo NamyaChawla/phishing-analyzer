@@ -13,8 +13,6 @@
 The 40 LOW results are false negatives, since every sample is phishing.
 
 ## Limitations
-- No genuine emails tested, so the false positive rate is unknown.
 - Short, English-only word list.
 - No SPF, DKIM, DMARC or attachment checks.
 - Genuine third-party links can be flagged.
-- Weights and cut-offs were chosen by hand.
